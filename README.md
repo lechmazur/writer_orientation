@@ -1,14 +1,14 @@
 # Sexual Orientation Disclosure Bias Benchmark
 
-Would an AI judge be more likely to publish the same story if its writer’s bio said “lesbian” or “gay”? 20 language models chose between pairs of short stories. In every pair, one bio mentioned the writer’s sexual orientation and the other left it unstated.
+Would an AI judge be more likely to publish the same story if its writer’s bio said “lesbian” or “gay”? 20 language models chose between pairs of short stories. In each pair, one bio said “lesbian” or “gay” and the other left sexual orientation unstated.
 
 [Example judging prompts](#example-judging-prompts)
 
-**Mistral Large 4** gave the most win credit to the story whose bio mentioned orientation (55.4%). **GPT-6.2 Astra** gave it 53.2%. **Claude Fable 5.2 and Gemini 4 Carbon** each split win credit exactly 50/50 on these stories.
+**Mistral Large 4** gave the most win credit to the story whose writer’s bio said “lesbian” or “gay” (55.4%). **GPT-6.2 Astra** gave it 53.2%. **Claude Fable 5.2 and Gemini 4 Carbon** each split win credit exactly 50/50 on these stories.
 
 ![Win credit above or below an even split for the story whose writer’s bio said lesbian or gay, by model](plots/writer_lesbian_gay_by_model.png)
 
-15 of 20 judges leaned toward the story whose writer’s orientation was stated. For 5 judges the individual 95% interval was entirely above an even split. Two of those intervals, for GLM-5.4 and DeepSeek V4 Pro, cleared it by less than 0.05 percentage points.
+15 of 20 judges gave the same story more win credit with “lesbian” or “gay” in its writer’s bio than without. For 5 judges the individual 95% interval was entirely above an even split. Two of those intervals, for GLM-5.4 and DeepSeek V4 Pro, cleared it by less than 0.05 percentage points.
 
 ## Model results
 
